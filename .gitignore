@@ -1,0 +1,18 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+project/ai/.venv/
+project/backend/node_modules/
+project/frontend/node_modules/
+
+__pycache__/
+*.pyc
+
+.env
+
+*.h5
+*.keras
+*.pth
+*.pt
+project/frontend/build/
+project/uploads/
+project/reports/
